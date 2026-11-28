@@ -2,10 +2,9 @@
   "app_name": "Tamil Calendar",
   "version": "1.0.0",
   "message": "Welcome to my app",
-  "tools": [
+  "tools":
     {
       "key1": "Y2EtYXBwLXB1Yi0zODMxMTg3MzAwMzAwMjA2LzQ3MDYyMzA3OTg=",
       "key2": "Y2EtYXBwLXB1Yi0zOTQwMjU2MDk5OTQyNTQ0LzEwMzMxNzM3MTI=",
     }
-  ]
 }
